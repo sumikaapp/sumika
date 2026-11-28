@@ -53,10 +53,10 @@
 
 | ファイル | 形式 | 対象 |
 |---------|------|------|
-| `smart_speaker_*_cuda_x64-setup.exe` | インストーラー（推奨） | NVIDIA GPU 搭載 PC。**別途 CUDA Toolkit 12.8 以降の 12.x が必要（13.x では動きません）** |
+| `smart_speaker_*_cuda_x64-setup.exe` | インストーラー（推奨） | NVIDIA GPU 搭載 PC。**別途 CUDA Toolkit 12.8 以降が必要** |
 | `smart_speaker_*_cpu_x64-setup.exe` | インストーラー | GPU が無い PC。動きますが、聞き取りだけで十数秒かかります（下記） |
 | `smart_speaker-*-windows-cpu_portable.7z` | ポータブル版 | インストールせずに使いたい方 |
-| `smart_speaker-*-windows-cuda_portable.7z` | ポータブル版 | 同上（NVIDIA GPU 向け）。**別途 CUDA Toolkit 12.8 以降の 12.x が必要（13.x では動きません）** |
+| `smart_speaker-*-windows-cuda_portable.7z` | ポータブル版 | 同上（NVIDIA GPU 向け）。**別途 CUDA Toolkit 12.8 以降が必要** |
 
 `latest-cpu.json` / `latest-cuda.json` はアプリの自動更新用ファイルです（手動ダウンロード不要）。
 
